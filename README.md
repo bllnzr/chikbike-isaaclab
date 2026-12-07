@@ -117,7 +117,7 @@ Vertical-velocity and torque penalties are deliberately disabled, so the policy 
 **Prerequisites:** Linux, an NVIDIA RTX GPU, and Isaac Sim 5.0 + Isaac Lab 2.2.1 with RSL-RL ([install guide](https://isaac-sim.github.io/IsaacLab/)). See [Reproducibility](#reproducibility) for the exact versions.
 
 ```bash
-git clone <this-repo> chikbike && cd chikbike
+git clone https://github.com/bllnzr/chikbike-isaaclab.git && cd chikbike-isaaclab
 export ISAACLAB_ROOT=/path/to/IsaacLab        # defaults to ~/IsaacLab
 # export ISAACLAB_VENV=/path/to/venv          # if your env isn't already active
 
