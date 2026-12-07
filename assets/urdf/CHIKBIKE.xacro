@@ -1,0 +1,196 @@
+<?xml version="1.0" ?>
+<robot name="CHIKBIKE" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find CHIKBIKE_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find CHIKBIKE_description)/urdf/CHIKBIKE.trans" />
+<xacro:include filename="$(find CHIKBIKE_description)/urdf/CHIKBIKE.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.06789587625023358 -0.021235406562769354 0.5255752456341313" rpy="0 0 0"/>
+    <mass value="129.22895686686326"/>
+    <inertia ixx="4.810588" iyy="1.398923" izz="3.733123" ixy="-0.000175" iyz="0.309051" ixz="6.5e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="leftleg_up_1">
+  <inertial>
+    <origin xyz="0.015498587867164154 -0.02820230419413216 -0.054878574065233554" rpy="0 0 0"/>
+    <mass value="1.5798559124110252"/>
+    <inertia ixx="0.009355" iyy="0.006261" izz="0.003453" ixy="8.1e-05" iyz="-0.003423" ixz="-0.000125"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.1179 -0.029835 -0.327752" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/leftleg_up_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.1179 -0.029835 -0.327752" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/leftleg_up_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="leftleg_down_1">
+  <inertial>
+    <origin xyz="-0.02063554406183024 0.034978389394469886 -0.052908281835514395" rpy="0 0 0"/>
+    <mass value="0.5185133573155198"/>
+    <inertia ixx="0.001363" iyy="0.001003" izz="0.00051" ixy="4.4e-05" iyz="0.000582" ixz="-6.5e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.1579 0.080942 -0.172112" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/leftleg_down_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.1579 0.080942 -0.172112" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/leftleg_down_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_feet_1">
+  <inertial>
+    <origin xyz="-0.011999980913679514 -0.012127457232704553 -0.009564192476681983" rpy="0 0 0"/>
+    <mass value="0.06541123210948394"/>
+    <inertia ixx="2.8e-05" iyy="8e-06" izz="2.8e-05" ixy="0.0" iyz="-5e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.1379 -0.02704 -0.018738" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/left_feet_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.1379 -0.02704 -0.018738" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/left_feet_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="rightleg_up_1">
+  <inertial>
+    <origin xyz="-0.015569558613508774 -0.02838167363330994 -0.05512891300352957" rpy="0 0 0"/>
+    <mass value="1.5798559124110256"/>
+    <inertia ixx="0.009483" iyy="0.006343" izz="0.003501" ixy="-9.2e-05" iyz="-0.003485" ixz="0.000111"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0179 -0.029835 -0.327752" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/rightleg_up_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0179 -0.029835 -0.327752" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/rightleg_up_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="rightleg_down_1">
+  <inertial>
+    <origin xyz="0.020635014515243924 0.03497603847719118 -0.052905753159472546" rpy="0 0 0"/>
+    <mass value="0.5185424156353837"/>
+    <inertia ixx="0.001363" iyy="0.001003" izz="0.00051" ixy="-4.4e-05" iyz="0.000582" ixz="6.5e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.022666 0.082373 -0.170114" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/rightleg_down_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.022666 0.082373 -0.170114" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/rightleg_down_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_feet_1">
+  <inertial>
+    <origin xyz="0.011999691020011447 -0.012127810161073109 -0.00956486610366565" rpy="0 0 0"/>
+    <mass value="0.06541148689686957"/>
+    <inertia ixx="2.8e-05" iyy="8e-06" izz="2.8e-05" ixy="0.0" iyz="-5e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.002666 -0.025609 -0.016741" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/right_feet_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.002666 -0.025609 -0.016741" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find CHIKBIKE_description)/meshes/right_feet_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 1" type="continuous">
+  <origin xyz="0.1179 0.029835 0.327752" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="leftleg_up_1"/>
+  <axis xyz="1.0 -0.0 0.0"/>
+</joint>
+
+<joint name="Revolute 2" type="continuous">
+  <origin xyz="0.04 -0.110777 -0.15564" rpy="0 0 0"/>
+  <parent link="leftleg_up_1"/>
+  <child link="leftleg_down_1"/>
+  <axis xyz="1.0 -0.0 0.0"/>
+</joint>
+
+<joint name="Revolute 3" type="continuous">
+  <origin xyz="-0.02 0.107982 -0.153374" rpy="0 0 0"/>
+  <parent link="leftleg_down_1"/>
+  <child link="left_feet_1"/>
+  <axis xyz="1.0 -0.0 0.0"/>
+</joint>
+
+<joint name="Revolute 4" type="continuous">
+  <origin xyz="0.0179 0.029835 0.327752" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="rightleg_up_1"/>
+  <axis xyz="-1.0 0.0 -0.0"/>
+</joint>
+
+<joint name="Revolute 5" type="continuous">
+  <origin xyz="-0.040566 -0.112208 -0.157638" rpy="0 0 0"/>
+  <parent link="rightleg_up_1"/>
+  <child link="rightleg_down_1"/>
+  <axis xyz="-1.0 -0.0 0.0"/>
+</joint>
+
+<joint name="Revolute 6" type="continuous">
+  <origin xyz="0.02 0.107982 -0.153373" rpy="0 0 0"/>
+  <parent link="rightleg_down_1"/>
+  <child link="right_feet_1"/>
+  <axis xyz="-1.0 0.0 -0.0"/>
+</joint>
+
+</robot>

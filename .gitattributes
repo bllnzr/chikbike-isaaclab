@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.usd binary
+*.usda text
+*.stl binary
+*.pt binary
+*.png binary
+*.gif binary
+*.mp4 binary

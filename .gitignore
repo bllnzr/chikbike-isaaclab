@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+logs/
+outputs/
+multirun/
+checkpoints/exported/
+checkpoints/videos/
+.env
+.env.*
+.vscode/
+.idea/
+EXPORT_AUDIT.local.txt
+.pytest_cache/
+.ruff_cache/
+
+# Third-party scene assets are not redistributed (see assets/maps/README.md)
+assets/maps/*
+!assets/maps/README.md
+
+# Raw screen recordings
+*.webm

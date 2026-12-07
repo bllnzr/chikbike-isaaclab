@@ -1,0 +1,1 @@
+Original Isaac Lab notices are retained where found. Check source headers and third-party licenses. No license has been selected for your original CHIKBIKE work or CAD assets; select one before public distribution. Do not publish third-party assets without permission.
