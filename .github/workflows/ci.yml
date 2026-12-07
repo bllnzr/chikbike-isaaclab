@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Isaac Sim needs an RTX GPU, so CI checks everything that can break a
+# clone on another machine without launching the simulator.
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pytest ruff usd-core
+      - name: Lint (correctness rules)
+        run: ruff check .
+      - name: Asset and configuration checks
+        run: pytest
+      - name: Launcher syntax
+        run: bash -n run.sh
