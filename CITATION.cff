@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use CHIKBIKE, please cite it."
+title: "CHIKBIKE: a custom biped with learned locomotion in Isaac Lab"
+type: software
+authors:
+  - given-names: Bilal
+license: MIT
+keywords:
+  - reinforcement learning
+  - legged robotics
+  - biped
+  - locomotion
+  - Isaac Lab
+  - Isaac Sim
+  - PPO
